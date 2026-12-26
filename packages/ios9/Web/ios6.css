@@ -1,0 +1,48 @@
+/* Map flex rows and columns onto the original iOS WebKit box model. */
+html,body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+#app,header,#heading,#landing,#bottom,#drawer,.bar,#sheet,#sheetBtns,.row,#progress,.summary,.buildrow,.fact,#veil{display:-webkit-box;-webkit-box-align:center}
+#app,#drawer,#sheet{-webkit-box-align:stretch}
+#app,#heading,#landing,#drawer,#sheet{-webkit-box-orient:vertical}
+#heading{-webkit-box-align:start;-webkit-box-pack:center}
+#heading b,#heading span,.row span,#modelLabel,#choose{display:block}
+#heading{width:55%;max-width:55%}
+#landing,#veil{-webkit-box-pack:center}
+#sheetBtns{-webkit-box-pack:end}
+.space,#chat,#sidebar,#landing,#sheetBody,#drawerTitle{-webkit-box-flex:1}
+#app,footer,header{width:100%}footer{margin:0 auto}
+button{display:-webkit-inline-box;-webkit-box-pack:center;-webkit-box-align:center}
+.row,.summary,.buildrow{-webkit-box-pack:start}
+#bottom #model{max-width:53%;-webkit-box-flex:0}
+#sheet{max-width:100%;width:100%;-webkit-box-flex:1}
+#drawer{max-width:86%}
+#prompt{height:52px}
+#toast{-webkit-transform:translateX(-50%);width:80%}
+#feed{width:100%}
+@media(max-height:350px){#landing .logo{display:none}}
+
+#bottom{position:relative;display:block;height:42px;width:100%}
+#actions,#mode,#model,#send{position:absolute;top:0;display:block;height:42px;min-height:42px;line-height:42px;padding:0;margin:0;text-align:center}
+#bottom #actions{left:0;width:30px}
+#bottom #actions svg{position:absolute;left:4px;top:12px}
+#bottom #mode{left:29px;width:46px}
+#bottom #model{left:80px;right:43px;max-width:none;overflow:hidden;text-align:left}
+#bottom #modelLabel{display:block;width:100%;max-width:100%;padding-right:14px;line-height:42px}
+#bottom #model i{position:absolute;right:0;top:14px}
+#bottom #send{right:1px;top:4px;width:34px;height:34px;min-height:34px}
+#send svg{position:absolute;left:7px;top:7px}
+#heading{-webkit-box-align:start;text-align:left;overflow:hidden}
+#heading span,#heading b{display:block;width:100%;text-align:left}
+#composer{padding:4px 9px}
+#progress{width:100%}
+#veil{padding:9px}
+#sheet{max-height:100%}
+#sheetBody{max-height:270px;overflow:auto;-webkit-overflow-scrolling:touch}
+select{color:#222}
+@media(max-height:265px){#sheetBody{max-height:108px}#landing{visibility:hidden}}
+.fact{display:block}.fact i{display:inline-block;vertical-align:middle}
+.fact span{display:inline}.fact button{margin:6px 6px 0 0}
+@media(max-height:265px){
+  #sheetBody.typing>*:not(.typing),#sheetBody.typing>div.typing>*:not(.typing){display:none!important}
+  #sheetBody.typing{padding:9px 14px;min-height:62px;overflow:visible;-webkit-overflow-scrolling:auto}
+  #sheetBody.typing input{margin-bottom:0}
+}

@@ -1,0 +1,10 @@
+Package: org.opencode9.studio
+Name: OpenCode for iOS 9
+Version: 0.1.1
+Architecture: iphoneos-arm
+Description: On-device OpenCode agent, conversations and UIKit builds for iPad.
+Maintainer: OpenCode9 local fork
+Author: OpenCode9 contributors
+Section: Development
+Depends: firmware (>= 9.0)
+Recommends: ldid, ai.akemi.appinst

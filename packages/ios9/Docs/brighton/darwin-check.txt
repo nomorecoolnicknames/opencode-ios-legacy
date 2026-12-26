@@ -1,0 +1,18 @@
+hakios-open
+== XNULOADER v3 ==
+kernel.ver=2.3.4-hakios-darwin22.5-g63fc2b46
+Darwin Kernel Version 22.5.0: Sun Oct 25 22:52:46 PDT 2026; shimoku:xnu-8796.121.2[xnu-8796.121.2-dirty]/BUILD/obj/DEVELOPMENT_ARM64_BCM2837
+Hello from user space on Darwin!
+I am process 1, uid 0, console fd 0.
+pid 1 exited -- no exit reason available -- (signal 0, exit 0)
+panic(cpu 0 caller 0xfffffff007ae8240): initproc failed to start -- no exit reason available -- (signal 0, exit status 0 )
+
+hakios-wait
+== XNULOADER v3 ==
+kernel.ver=2.3.4-hakios-darwin22.5-g63fc2b46
+Darwin Kernel Version 22.5.0: Sun Oct 25 22:52:46 PDT 2026; shimoku:xnu-8796.121.2[xnu-8796.121.2-dirty]/BUILD/obj/DEVELOPMENT_ARM64_BCM2837
+Hello from user space on Darwin!
+I am process 1, uid 0, console fd 0.
+kernel.ver=(sysctl kern.hakios.version not available)
+GenericARMPE: the slower cores started too: 1 processors running
+qemu-system-aarch64: terminating on signal 15 from pid 1507705 (timeout)

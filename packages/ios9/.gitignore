@@ -1,0 +1,12 @@
+/.interface-design/
+/.theos/
+/packages/
+/build/
+/Resources/*.generated.*
+/Engine/node_modules/
+*.d
+*.o
+*.ipa
+*.deb
+*.zip
+*.log

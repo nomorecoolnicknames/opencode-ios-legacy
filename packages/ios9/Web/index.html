@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; frame-src 'none'">
+<title>OpenCode</title>
+<style>/*STUDIO_STYLE*/</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <button id="navBtn" class="icon" data-icon="left" aria-label="Проекты и сессии"></button>
+    <button id="heading"><b id="sessionName">Новая сессия</b><span id="projectName"></span></button>
+    <div class="space"></div>
+    <button id="plusTask" class="icon" data-icon="add" aria-label="Новая сессия"></button>
+    <button id="options" class="icon" data-icon="dots" aria-label="Действия"></button>
+  </header>
+  <div id="chat" class="scroll"><div id="feed"></div></div>
+  <section id="landing">
+    <div class="logo"><!--WORDMARK--></div>
+    <button id="project"><i data-icon="folder"></i><span id="choose"></span><i data-icon="chevron"></i></button>
+  </section>
+  <footer>
+    <div id="progress" class="hide"><i></i><span id="activity"></span></div>
+    <section id="composer">
+      <textarea id="prompt" rows="2" placeholder="Что хотите сделать?" aria-label="Задача для агента"></textarea>
+      <div id="bottom">
+        <button id="actions" data-icon="add" class="icon" aria-label="Добавить контекст"></button>
+        <button id="mode" aria-label="Режим агента">Build</button>
+        <button id="model"><span id="modelLabel">Выбрать модель</span><i data-icon="chevron"></i></button>
+        <div class="space"></div>
+        <button id="send" data-icon="arrow" aria-label="Отправить" disabled></button>
+      </div>
+    </section>
+  </footer>
+</div>
+<div id="shade" class="hide"></div>
+<aside id="drawer" class="hide">
+  <div class="bar"><strong>Сессии</strong><div class="space"></div>
+    <button class="icon" id="closeNav" data-icon="close" aria-label="Закрыть"></button>
+  </div>
+  <div class="scroll" id="sidebar">
+    <button id="drawerProject" class="row"><i data-icon="folder"></i><span id="drawerTitle"></span><i data-icon="chevron"></i></button>
+    <button id="newThread" class="row"><i data-icon="add"></i>Новая сессия</button>
+    <div id="threads"></div>
+  </div>
+  <button id="info" class="row"><i data-icon="tablet"></i><span id="deviceText"></span></button>
+  <button id="settings" class="row"><i data-icon="sliders"></i>Настройки модели</button>
+</aside>
+<div id="veil" class="hide"><section id="sheet" role="dialog" aria-modal="true">
+  <div class="bar"><strong id="sheetTitle"></strong><div class="space"></div><button id="close" class="icon" data-icon="close" aria-label="Закрыть"></button></div>
+  <div id="sheetBody" class="scroll"></div><div id="sheetBtns"></div>
+</section></div>
+<div id="toast" role="alert" class="hide"></div>
+<script>/*STUDIO_JS*/</script>
+</body></html>

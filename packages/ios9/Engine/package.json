@@ -1,0 +1,22 @@
+{
+ "name": "opencode-ios9-runtime",
+ "private": true,
+ "version": "0.1.0",
+ "dependencies": {
+   "@opencode/schema": "2.6.7",
+   "@smithy/eventstream-codec": "4.2.14",
+   "@smithy/util-utf8": "4.2.2",
+   "@standard-schema/spec": "1.1.0",
+   "abort-controller": "3.0.0",
+   "buffer": "6.0.3",
+   "effect": "4.1.0",
+   "esbuild": "0.27.3",
+   "fast-text-encoding": "1.0.6",
+   "web-streams-polyfill": "4.2.0",
+   "whatwg-fetch": "3.6.20",
+   "whatwg-url": "14.2.0"
+ },
+ "optionalDependencies": {
+   "@esbuild/linux-x64": "0.27.3"
+ }
+}

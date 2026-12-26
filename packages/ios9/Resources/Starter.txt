@@ -1,0 +1,58 @@
+#import <UIKit/UIKit.h>
+
+@interface Counter : UIViewController
+@property (nonatomic) NSInteger count;
+@property (nonatomic, strong) UILabel *value;
+@end
+
+@implementation Counter
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    self.view.backgroundColor = [UIColor colorWithRed:0.08 green:0.10 blue:0.16 alpha:1];
+    self.value = [[UILabel alloc] init];
+    self.value.backgroundColor = [UIColor clearColor];
+    self.value.textAlignment = NSTextAlignmentCenter;
+    self.value.font = [UIFont boldSystemFontOfSize:104];
+    self.value.textColor = [UIColor whiteColor];
+    self.value.text = @"0";
+    [self.view addSubview:self.value];
+
+    UIButton *button = [UIButton buttonWithType:UIButtonTypeCustom];
+    button.tag = 42;
+    button.backgroundColor = [UIColor colorWithRed:0.41 green:0.90 blue:0.74 alpha:1];
+    button.layer.cornerRadius = 14;
+    button.titleLabel.font = [UIFont boldSystemFontOfSize:22];
+    [button setTitle:@"Добавить" forState:UIControlStateNormal];
+    [button setTitleColor:[UIColor blackColor] forState:UIControlStateNormal];
+    [button addTarget:self action:@selector(increment) forControlEvents:UIControlEventTouchUpInside];
+    [self.view addSubview:button];
+}
+- (void)viewDidLayoutSubviews {
+    [super viewDidLayoutSubviews];
+    CGPoint center = CGPointMake(CGRectGetMidX(self.view.bounds), CGRectGetMidY(self.view.bounds));
+    self.value.frame = CGRectMake(0, center.y - 138, self.view.bounds.size.width, 138);
+    [self.view viewWithTag:42].frame = CGRectMake(center.x - 117, center.y + 32, 234, 60);
+}
+- (void)increment {
+    self.count++;
+    self.value.text = [NSString stringWithFormat:@"%ld", (long)self.count];
+}
+@end
+
+@interface App : UIResponder <UIApplicationDelegate>
+@property (nonatomic, strong) UIWindow *window;
+@end
+@implementation App
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)options {
+    self.window = [[UIWindow alloc] initWithFrame:[UIScreen mainScreen].bounds];
+    self.window.rootViewController = [[Counter alloc] init];
+    [self.window makeKeyAndVisible];
+    return YES;
+}
+@end
+
+int main(int argc, char **argv) {
+    @autoreleasepool {
+        return UIApplicationMain(argc, argv, nil, NSStringFromClass([App class]));
+    }
+}
